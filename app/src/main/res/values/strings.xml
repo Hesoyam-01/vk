@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">vk</string>
+    <string name="template_text">кабаныч, когда узнал, что если сотрудникам не платит они начинают умирать от голода</string>
+    <string name="navigation_item_home">Главная</string>
+    <string name="navigation_item_favorite">Избранное</string>
+    <string name="navigation_item_profile">Профиль</string>
+</resources>
